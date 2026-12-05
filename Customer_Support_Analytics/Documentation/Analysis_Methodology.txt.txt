@@ -1,0 +1,46 @@
+# Analysis Methodology
+
+## 1. Introduction
+
+This document explains the methods used to analyse customer support ticket data using MySQL Workbench and Microsoft Power BI.
+
+## 2. SQL Analysis
+
+MySQL Workbench was used to perform the following analyses:
+
+- Total ticket count.
+- Ticket distribution by priority.
+- Ticket distribution by communication channel.
+- Ticket distribution by support queue.
+- Resolved and unresolved ticket analysis.
+- Average first response time by channel.
+- Average resolution time by queue.
+- Reopened ticket analysis.
+- Customer satisfaction by channel and queue.
+- Monthly complaint trends.
+- Top complaint subjects.
+- Unresolved tickets by priority.
+- Overall reopened rate.
+- Monthly customer satisfaction trends.
+
+## 3. Power BI Analysis
+
+Microsoft Power BI was used to create five dashboard pages:
+
+1. **Executive Overview:** Displays key performance indicators and overall ticket trends.
+2. **Complaint Analysis:** Examines complaint volumes, priorities, channels and reopened tickets.
+3. **Queue Performance:** Compares ticket volumes and resolution performance across queues.
+4. **Customer Satisfaction:** Analyses customer ratings by channel and queue.
+5. **Operational Analysis:** Displays first response time, unresolved tickets and reopened tickets.
+
+## 4. Interactive Features
+
+The dashboard includes slicers to filter data by available fields such as date, channel, priority and queue.
+
+## 5. Conclusion
+
+SQL was used to retrieve and analyse ticket information, while Power BI was used to present the results through interactive visualisations and key performance indicators.
+
+## 6. Data Coverage Note
+
+The SQL analysis currently uses 3,851 imported records, while the original Power BI dataset contains 4,000 records. Results from these two tools should not be treated as directly comparable until the record-count difference is investigated.

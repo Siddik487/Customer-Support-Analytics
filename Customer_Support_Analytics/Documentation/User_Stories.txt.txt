@@ -1,0 +1,73 @@
+# User Stories and Acceptance Criteria
+
+## User Story 1: View Overall Ticket Performance
+
+**As a** Customer Support Manager,  
+**I want to** view total, resolved and unresolved tickets,  
+**So that** I can understand overall support performance.
+
+**Acceptance Criteria:**
+- The dashboard displays total tickets.
+- The dashboard displays resolved tickets.
+- The dashboard displays unresolved tickets.
+- The resolution rate is displayed.
+
+## User Story 2: Analyse Complaint Trends
+
+**As a** Business Analyst,  
+**I want to** view ticket trends over time,  
+**So that** I can identify changes in complaint volume.
+
+**Acceptance Criteria:**
+- Tickets are displayed over time.
+- Users can filter tickets by date.
+- The chart updates when the date filter changes.
+
+## User Story 3: Compare Support Channels
+
+**As an** Operations Manager,  
+**I want to** compare ticket volumes across channels,  
+**So that** I can understand which channels receive more tickets.
+
+**Acceptance Criteria:**
+- Ticket counts are displayed for each channel.
+- Users can compare channel volumes.
+- Channel filters update the dashboard visuals.
+
+## User Story 4: Monitor Queue Performance
+
+**As a** Customer Support Manager,  
+**I want to** compare ticket volumes and average resolution times across queues,  
+**So that** I can identify areas requiring attention.
+
+**Acceptance Criteria:**
+- Ticket counts are displayed by queue.
+- Resolved and unresolved tickets can be compared.
+- Average resolution time is displayed for available records.
+
+## User Story 5: Analyse Customer Satisfaction
+
+**As a** Business Analyst,  
+**I want to** analyse customer ratings,  
+**So that** I can understand customer satisfaction patterns.
+
+**Acceptance Criteria:**
+- Average customer rating is displayed.
+- Rating distribution is shown.
+- Ratings can be analysed by channel and queue.
+- Missing ratings are excluded from average calculations.
+
+## User Story 6: Monitor Reopened Tickets
+
+**As an** Operations Manager,  
+**I want to** view reopened ticket counts and rates,  
+**So that** I can monitor tickets that require further attention.
+
+**Acceptance Criteria:**
+- Reopened ticket count is displayed.
+- Reopened rate is calculated.
+- Reopened tickets can be analysed using available dashboard filters.
+
+## Conclusion
+
+These user stories describe the main user needs addressed by the Customer Support Performance & Complaint Analytics Dashboard.

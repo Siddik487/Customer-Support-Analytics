@@ -1,0 +1,40 @@
+# Project Scope
+
+## 1. Project Name
+Customer Support Performance & Complaint Analytics Dashboard
+
+## 2. In Scope
+
+This project includes:
+
+- Analysing customer support ticket data.
+- Studying ticket volume by channel, queue and priority.
+- Analysing resolved and unresolved tickets.
+- Measuring first response and resolution times.
+- Analysing reopened tickets.
+- Evaluating customer satisfaction ratings.
+- Creating interactive dashboards using Power BI.
+- Performing data analysis using SQL.
+
+## 3. Out of Scope
+
+The project does not include:
+
+- Live customer support system integration.
+- Automatic complaint assignment.
+- Real-time ticket monitoring.
+- Individual customer or support agent performance analysis.
+- Predicting future complaints using machine learning.
+
+## 4. Project Users
+
+The dashboard is intended for:
+
+- Customer Support Managers
+- Operations Managers
+- Business Analysts
+- Management Teams
+
+## 5. Project Limitations
+
+The analysis is based on the available dataset. Customer details, agent information and formal SLA targets are not available in the dataset. Therefore, these areas are not included in the analysis.

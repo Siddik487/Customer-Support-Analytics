@@ -1,0 +1,48 @@
+# Business Insights Report
+
+## 1. Introduction
+
+This report describes the business insights that can be obtained from the Customer Support Performance & Complaint Analytics Dashboard.
+
+## 2. Areas of Analysis
+
+### Ticket Volume
+Analyse the total number of customer support tickets to understand the overall support workload.
+
+### Complaint Trends
+Review monthly ticket trends to identify periods with higher or lower complaint volumes.
+
+### Channel Performance
+Compare ticket volumes across communication channels to understand where customers submit more support requests.
+
+### Queue Performance
+Compare ticket volumes and average resolution times across support queues to identify areas requiring further investigation.
+
+### Ticket Resolution
+Monitor resolved and unresolved tickets to understand the current resolution status of support requests.
+
+### Reopened Tickets
+Analyse reopened ticket counts and rates to identify tickets that may require additional attention.
+
+### Customer Satisfaction
+Review customer rating distributions and average ratings to understand customer satisfaction patterns.
+
+### First Response Time
+Compare average first response times across channels to understand initial response performance.
+
+## 3. Business Recommendations
+
+1. Regularly monitor unresolved tickets.
+2. Investigate queues with higher average resolution times.
+3. Review channels with higher ticket volumes.
+4. Monitor reopened tickets to identify possible service-quality issues.
+5. Review customer ratings to understand satisfaction patterns.
+6. Use monthly ticket trends to support operational planning.
+
+## 4. Conclusion
+
+The dashboard provides a consolidated view of customer support operations. These insights can help managers identify areas requiring attention and support data-driven decisions.
+
+## 5. Data Limitation
+
+Actual numerical findings and recommendations should be finalised after reviewing the dashboard results. The SQL dataset currently contains 3,851 records, compared with 4,000 records in the original Power BI dataset.

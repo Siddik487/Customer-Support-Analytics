@@ -1,0 +1,35 @@
+# Non-Functional Requirements
+
+## 1. Introduction
+
+This document describes the non-functional requirements of the Customer Support Performance & Complaint Analytics Dashboard.
+
+## 2. Requirements
+
+### NFR-01: Usability
+The dashboard should have a simple and user-friendly design so users can understand the information easily.
+
+### NFR-02: Performance
+The dashboard should load visuals and respond to user filters smoothly for the available dataset.
+
+### NFR-03: Accuracy
+Calculations and visualisations should accurately represent the available customer support ticket data.
+
+### NFR-04: Data Quality
+Missing values should be handled appropriately without treating unavailable information as zero.
+
+### NFR-05: Consistency
+The same metrics should use consistent definitions across dashboard pages.
+
+### NFR-06: Maintainability
+The project should be organised into separate folders for datasets, SQL queries, Power BI files, documentation and DAX measures.
+
+### NFR-07: Readability
+Charts, tables, titles and labels should be clear and easy to understand.
+
+### NFR-08: Reliability
+The dashboard should display results based on the loaded dataset and its defined calculations.
+
+## 3. Conclusion
+
+These requirements help ensure that the dashboard is understandable, reliable, accurate and easy to maintain.

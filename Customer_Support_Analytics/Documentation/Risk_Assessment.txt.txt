@@ -1,0 +1,38 @@
+# Risk Assessment
+
+## Project: Customer Support Performance & Complaint Analytics Dashboard
+
+## 1. Introduction
+
+Risk assessment identifies possible issues that may affect the accuracy, quality and completion of the project.
+
+## 2. Project Risks and Mitigation
+
+### Risk 1: Missing Data
+**Risk:** Missing values may affect calculations and analysis.
+
+**Mitigation:** Identify missing values and exclude unavailable values from relevant calculations.
+
+### Risk 2: Inconsistent Record Counts
+**Risk:** The original CSV contains 4,000 records, while the MySQL import contains 3,851 records.
+
+**Mitigation:** Investigate the difference and validate record counts before comparing results across tools.
+
+### Risk 3: Incorrect Calculations
+**Risk:** Incorrect formulas may produce misleading dashboard results.
+
+**Mitigation:** Validate SQL queries, DAX measures and KPI calculations.
+
+### Risk 4: Incorrect Data Types
+**Risk:** Incorrect column data types may affect calculations and visualisations.
+
+**Mitigation:** Check and maintain appropriate data types during data preparation.
+
+### Risk 5: Dashboard Usability
+**Risk:** Poor visual organisation may make the dashboard difficult to understand.
+
+**Mitigation:** Use clear titles, meaningful charts, consistent formatting and interactive filters.
+
+## 3. Conclusion
+
+Identifying and managing these risks helps improve the reliability, accuracy and usability of the project.

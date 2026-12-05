@@ -1,0 +1,32 @@
+# User Acceptance Testing (UAT) Test Cases
+
+## Project: Customer Support Performance & Complaint Analytics Dashboard
+
+| Test ID | Test Scenario | Expected Result |
+|---|---|---|
+| UAT-01 | Check total ticket count | Dashboard displays the correct total ticket count |
+| UAT-02 | Check resolved tickets | Displays tickets with a resolution date |
+| UAT-03 | Check unresolved tickets | Displays tickets without a resolution date |
+| UAT-04 | Filter tickets by channel | Visuals update according to the selected channel |
+| UAT-05 | Filter tickets by priority | Visuals update according to the selected priority |
+| UAT-06 | Filter tickets by date | Visuals update according to the selected date range |
+| UAT-07 | Check complaint trends | Displays ticket counts over time |
+| UAT-08 | Check average resolution time | Displays the average for tickets with available resolution dates |
+| UAT-09 | Check reopened tickets | Displays the correct reopened ticket count |
+| UAT-10 | Check customer satisfaction | Displays ratings and excludes missing values from the average |
+| UAT-11 | Filter by queue | Visuals update according to the selected queue |
+| UAT-12 | Navigate between pages | Users can access all five dashboard pages |
+
+## UAT Status
+
+The above test cases are planned for dashboard validation.
+
+| Status | Meaning |
+|---|---|
+| Not Tested | Test has not been performed |
+| Pass | Actual result matches expected result |
+| Fail | Actual result does not match expected result |
+
+## Conclusion
+
+These test cases will help verify the accuracy, functionality and usability of the Customer Support Performance & Complaint Analytics Dashboard.

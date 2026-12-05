@@ -1,0 +1,30 @@
+# Data Dictionary
+
+## Project: Customer Support Performance & Complaint Analytics Dashboard
+
+| Column Name | Description | Data Type |
+|---|---|---|
+| ticket_id | Unique identifier for each support ticket | Text |
+| opened_at | Date and time when the ticket was created | Date/Time |
+| channel | Communication channel through which the ticket was received | Text |
+| queue | Support queue assigned to the ticket | Text |
+| priority | Priority level of the ticket | Text |
+| subject | Subject or description of the ticket | Text |
+| first_response_min | Time taken for the first response, in minutes | Whole Number |
+| resolved_at | Date and time when the ticket was resolved | Date/Time |
+| reopened | Indicates whether the ticket was reopened | Boolean |
+| csat | Customer satisfaction rating | Whole Number |
+
+## Derived Columns in Power BI
+
+| Column Name | Description |
+|---|---|
+| Resolution_Hours | Time between ticket creation and resolution, in hours |
+| First_Response_Hours | First response time converted from minutes to hours |
+
+## Notes
+
+- Missing first response times are kept as blank values.
+- Missing resolution dates indicate unresolved tickets.
+- Missing customer ratings are excluded from average rating calculations.
+- The dataset does not contain customer names, agent details or formal SLA targets.

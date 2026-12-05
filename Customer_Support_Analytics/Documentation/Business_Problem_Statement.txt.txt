@@ -1,0 +1,33 @@
+# Business Problem Statement
+
+## 1. Problem Background
+
+Customer support teams receive complaints through different communication channels. Managing a large number of support tickets can make it difficult to monitor complaint volumes, response times, resolution performance and customer satisfaction.
+
+## 2. Business Problem
+
+The organisation needs a clear way to analyse customer support ticket data. Without proper analysis, it may be difficult to identify complaint trends, understand unresolved tickets, monitor reopened complaints and evaluate customer ratings.
+
+## 3. Business Need
+
+A centralised analytics dashboard is needed to convert support ticket data into meaningful business insights. It should help stakeholders monitor support performance and identify areas that may require improvement.
+
+## 4. Proposed Solution
+
+Develop an interactive Customer Support Performance & Complaint Analytics Dashboard using SQL and Power BI.
+
+The dashboard will analyse:
+- Ticket volume and complaint trends
+- Ticket distribution by channel, queue and priority
+- Resolved and unresolved tickets
+- First response and resolution times
+- Reopened tickets
+- Customer satisfaction ratings
+
+## 5. Business Benefits
+
+- Better visibility into customer support performance.
+- Easier identification of complaint patterns.
+- Improved monitoring of unresolved and reopened tickets.
+- Better understanding of customer satisfaction.
+- Data-driven decision-making for support operations.

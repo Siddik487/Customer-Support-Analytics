@@ -1,0 +1,38 @@
+# Business Rules
+
+## Project: Customer Support Performance & Complaint Analytics Dashboard
+
+### BR-01: Ticket Identification
+Each support ticket is identified using its unique Ticket ID.
+
+### BR-02: Ticket Status
+- A ticket with a resolution date is classified as Resolved.
+- A ticket without a resolution date is classified as Unresolved.
+
+### BR-03: Resolution Rate
+Resolution Rate is calculated by dividing resolved tickets by total tickets and multiplying by 100.
+
+### BR-04: First Response Time
+Average first response time is calculated using available first response values only.
+
+### BR-05: Resolution Time
+Resolution time is calculated as the difference between ticket creation and resolution dates.
+
+### BR-06: Reopened Tickets
+A ticket marked True in the Reopened field is classified as a reopened ticket.
+
+### BR-07: Reopened Rate
+Reopened Rate is calculated by dividing reopened tickets by total tickets and multiplying by 100.
+
+### BR-08: Customer Satisfaction
+Average customer rating is calculated using available customer ratings only. Missing ratings are excluded.
+
+### BR-09: Date Analysis
+Ticket trends are analysed using the ticket creation date.
+
+### BR-10: Missing Data
+Missing values must remain blank and must not be treated as zero during calculations.
+
+## Conclusion
+
+These business rules maintain consistency in the calculations and interpretation of customer support data across the dashboard.

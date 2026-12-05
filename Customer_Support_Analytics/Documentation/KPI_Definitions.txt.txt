@@ -1,0 +1,55 @@
+# KPI Definitions
+
+## Project: Customer Support Performance & Complaint Analytics Dashboard
+
+### 1. Total Tickets
+**Definition:** Total number of support tickets in the dataset.
+
+**Purpose:** Measures the overall volume of customer support requests.
+
+### 2. Resolved Tickets
+**Definition:** Number of tickets with an available resolution date.
+
+**Purpose:** Measures how many tickets have been resolved.
+
+### 3. Unresolved Tickets
+**Definition:** Number of tickets without a resolution date.
+
+**Purpose:** Helps monitor tickets that remain unresolved.
+
+### 4. Resolution Rate
+**Definition:** Percentage of tickets that have been resolved.
+
+**Calculation:** (Resolved Tickets / Total Tickets) × 100
+
+**Purpose:** Measures the proportion of tickets resolved.
+
+### 5. Average First Response Time
+**Definition:** Average time taken to provide the first response, excluding missing values.
+
+**Purpose:** Helps understand initial response performance.
+
+### 6. Average Resolution Time
+**Definition:** Average time between ticket creation and resolution, considering tickets with available resolution dates.
+
+**Purpose:** Helps understand how long ticket resolution takes.
+
+### 7. Reopened Tickets
+**Definition:** Number of tickets marked as reopened.
+
+**Purpose:** Identifies tickets that required further attention after being reopened.
+
+### 8. Reopened Rate
+**Definition:** Percentage of tickets marked as reopened.
+
+**Calculation:** (Reopened Tickets / Total Tickets) × 100
+
+**Purpose:** Helps monitor the frequency of reopened tickets.
+
+### 9. Average Customer Rating
+**Definition:** Average of the available customer satisfaction ratings, excluding missing values.
+
+**Purpose:** Provides an overview of customer satisfaction.
+
+## Note
+All KPIs are calculated using the available dataset. Missing values are not treated as zero.

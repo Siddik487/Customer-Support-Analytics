@@ -1,0 +1,49 @@
+# Data Cleaning and Preparation Report
+
+## 1. Introduction
+
+The customer support ticket dataset was prepared for analysis using Power Query in Microsoft Power BI.
+
+## 2. Data Preparation Activities
+
+### Data Type Correction
+- Ticket ID was set as Text.
+- Ticket dates were set as Date/Time.
+- Response time was set as Whole Number.
+- Customer rating was set as Whole Number.
+- Reopened was set as True/False.
+
+### Text Cleaning
+- Trimmed unnecessary spaces from text columns.
+
+### Duplicate Check
+- Checked ticket IDs for duplicate records.
+- No duplicate ticket IDs were identified in the original dataset.
+
+### Missing Value Handling
+- Missing first response times were retained as blank.
+- Missing resolution dates were retained as blank.
+- Missing customer ratings were retained as blank.
+- Missing values were not replaced with zero.
+
+### Derived Columns
+- Created Resolution_Hours to calculate ticket resolution duration in hours.
+- Created First_Response_Hours to convert first response minutes into hours.
+
+## 3. Dataset Quality Observations
+
+The original dataset contained:
+- 4,000 records.
+- 149 missing first response values.
+- 225 missing resolution dates.
+- 2,774 missing customer ratings.
+
+## 4. SQL Import Observation
+
+The original dataset contains 4,000 records, while the table currently imported into MySQL contains 3,851 records.
+
+This difference has not yet been investigated. SQL analysis should therefore be understood as being based on the 3,851 imported records.
+
+## 5. Conclusion
+
+The dataset was prepared for analysis by correcting data types, trimming text values, checking duplicates, retaining missing values appropriately and creating additional time-based columns.

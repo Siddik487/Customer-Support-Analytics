@@ -1,0 +1,25 @@
+# Project Assumptions and Limitations
+
+## 1. Project Assumptions
+
+1. Each Ticket ID represents one customer support ticket.
+2. A ticket with a resolution date is considered resolved.
+3. A ticket without a resolution date is considered unresolved.
+4. The Reopened field indicates whether a ticket was reopened.
+5. Customer satisfaction ratings are analysed using available rating values only.
+6. Ticket trends are analysed using the ticket creation date.
+7. Average response and resolution times are calculated using available values only.
+
+## 2. Project Limitations
+
+1. The dataset does not contain customer names or customer demographic details.
+2. Individual support agent performance cannot be analysed because agent information is unavailable.
+3. Formal SLA compliance cannot be measured because SLA targets are not provided.
+4. The dataset does not provide detailed complaint categories.
+5. Real-time ticket monitoring is not included.
+6. Predictive analysis is outside the scope of this project.
+7. The original dataset contains 4,000 records, but the current MySQL import contains 3,851 records. This difference has not yet been investigated.
+
+## 3. Conclusion
+
+The project provides useful insights based on the available customer support data. The above assumptions and limitations should be considered when interpreting dashboard results.

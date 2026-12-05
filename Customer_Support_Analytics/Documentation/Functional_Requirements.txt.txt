@@ -1,0 +1,44 @@
+# Functional Requirements
+
+## 1. Introduction
+
+This document describes the functional requirements of the Customer Support Performance & Complaint Analytics Dashboard.
+
+## 2. Functional Requirements
+
+### FR-01: Ticket Overview
+The dashboard must display the total number of customer support tickets.
+
+### FR-02: Ticket Status Analysis
+The dashboard must show resolved and unresolved ticket counts based on the availability of resolution dates.
+
+### FR-03: Channel Analysis
+The dashboard must display ticket distribution across different communication channels.
+
+### FR-04: Priority Analysis
+The dashboard must show the number of tickets for each priority level.
+
+### FR-05: Queue Analysis
+The dashboard must compare ticket volumes and resolution performance across queues.
+
+### FR-06: Complaint Trend Analysis
+The dashboard must display ticket trends over time.
+
+### FR-07: Response Time Analysis
+The dashboard must calculate and display average first response time.
+
+### FR-08: Resolution Time Analysis
+The dashboard must calculate and display average resolution time for tickets with available resolution dates.
+
+### FR-09: Reopened Ticket Analysis
+The dashboard must display reopened ticket counts and reopening rates.
+
+### FR-10: Customer Satisfaction Analysis
+The dashboard must display customer rating distributions and average customer ratings, excluding missing ratings.
+
+### FR-11: Interactive Filtering
+Users must be able to filter dashboard information using available slicers such as date, channel, priority and queue.
+
+## 3. Expected Output
+
+The dashboard should present ticket information through KPI cards, charts, tables and interactive filters.

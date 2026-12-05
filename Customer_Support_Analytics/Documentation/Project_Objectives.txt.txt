@@ -1,0 +1,25 @@
+# Project Objectives
+
+## Primary Objective
+
+To analyse customer support ticket data and develop an interactive Power BI dashboard that provides insights into complaint patterns, support operations and customer satisfaction.
+
+## Specific Objectives
+
+1. Measure the total number of customer support tickets.
+2. Identify complaint trends across different months.
+3. Compare ticket volumes across communication channels.
+4. Analyse ticket distribution by priority and queue.
+5. Monitor resolved and unresolved tickets.
+6. Calculate average first response time.
+7. Analyse average ticket resolution time.
+8. Identify reopened ticket patterns.
+9. Evaluate customer satisfaction ratings.
+10. Present meaningful insights through interactive Power BI reports.
+
+## Expected Results
+
+- A clear understanding of customer support ticket patterns.
+- Better visibility into operational performance.
+- Identification of areas requiring improvement.
+- Data-driven insights to support business decisions.

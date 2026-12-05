@@ -1,0 +1,52 @@
+# Stakeholder Analysis
+
+## 1. Introduction
+
+Stakeholder analysis identifies the people who are interested in the Customer Support Performance & Complaint Analytics Dashboard and their information requirements.
+
+## 2. Key Stakeholders
+
+### Customer Support Manager
+**Role:** Monitors customer support operations.
+
+**Requirements:**
+- View total and unresolved tickets.
+- Monitor response and resolution times.
+- Identify reopened complaints.
+
+### Operations Manager
+**Role:** Evaluates overall operational performance.
+
+**Requirements:**
+- Compare ticket volumes across queues.
+- Monitor complaint trends.
+- Identify operational areas requiring improvement.
+
+### Business Analyst
+**Role:** Analyses ticket data and prepares business insights.
+
+**Requirements:**
+- Analyse ticket patterns by channel and priority.
+- Evaluate customer satisfaction.
+- Prepare reports and identify trends.
+
+### Senior Management
+**Role:** Uses business insights for decision-making.
+
+**Requirements:**
+- View overall support performance.
+- Understand customer satisfaction trends.
+- Review key performance indicators.
+
+## 3. Stakeholder Summary
+
+| Stakeholder | Main Requirement |
+|---|---|
+| Customer Support Manager | Monitor support performance |
+| Operations Manager | Analyse operational efficiency |
+| Business Analyst | Identify trends and insights |
+| Senior Management | Support business decisions |
+
+## 4. Conclusion
+
+The dashboard provides different stakeholders with useful information to understand customer support performance and make informed decisions.
